@@ -3,3 +3,5 @@
    ![](https://github.com/binbinmeng/nvidia-dl-productions/blob/master/tensorrt/images/pasted-image-0-12-e1512971301482-1024x493.png)
    从图中可以看出，TRT（TensorRT的简称）的优化包含五大部分：Layer&Tensor Fusion, Kernal Auto-Tuning, Multi-stream Execution, Dynamic Tensor Memory, Precision Calibration。下面就着重从这五个方面进行介绍。
    ## Layer&Tensor Fusion
+   以一个具有多个卷积和激活操作的神经网络为例：
+   ![](https://github.com/binbinmeng/nvidia-dl-productions/blob/master/tensorrt/images/network_optimization-624x369.png)
