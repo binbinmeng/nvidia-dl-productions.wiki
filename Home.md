@@ -5,3 +5,7 @@
    ## Layer&Tensor Fusion
    以一个具有多个卷积和激活操作的神经网络为例：
    ![](https://github.com/binbinmeng/nvidia-dl-productions/blob/master/tensorrt/images/network_optimization-624x369.png)
+
+   ![](https://github.com/binbinmeng/nvidia-dl-productions/blob/master/tensorrt/images/network_horizontal_fusion-624x379.png)
+
+   ![](https://github.com/binbinmeng/nvidia-dl-productions/blob/master/tensorrt/images/network_horizontal_fusion-624x379.png)
