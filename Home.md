@@ -10,3 +10,10 @@
    ![](https://github.com/binbinmeng/nvidia-dl-productions/blob/master/tensorrt/images/network_vertical_fusion-624x374.png)
    ### Horizontal Fusion
    ![](https://github.com/binbinmeng/nvidia-dl-productions/blob/master/tensorrt/images/network_horizontal_fusion-624x379.png)
+   ## 2. Kernal Auto-Turning
+   [Multi-Kernel Auto-Tuning on GPUs: Performance and Energy-Aware Optimization](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=7092758)
+
+   [Autotuning GPU Kernels via Static and Predictive Analysis](https://arxiv.org/pdf/1701.08547.pdf)
+
+
+   
